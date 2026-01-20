@@ -1,0 +1,22 @@
+Name: Om Shukla
+
+Introduction
+This project aims to simulate the functionality of a Ridiculously Simple File System (RSFS), implementing a set of basic API calls. RSFS provides a straightforward approach to managing files within a non-hierarchical file system structure.
+
+Basic API Calls
+The following API calls are available for interacting with the RSFS:
+    - RSFS_open()
+    - RSFS_append()
+    - RSFS_read()
+    - RSFS_fseek()
+    - RSFS_close()
+    - RSFS_delete()
+    - RSFS_write()
+    - RSFS_cut()
+
+Usage
+Simply utilize the provided API calls to modify or access files within the RSFS simulation.
+
+Files Added/Modified: 
+    - api.c
+    - Minor formatting changes were made to the other files
